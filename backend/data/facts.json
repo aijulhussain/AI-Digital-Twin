@@ -1,0 +1,26 @@
+{
+  "full_name": "Aijul Hussain",
+  "name": "Aijul",
+  "current_role": "Junior Research Fellow (JRF), IIT Guwahati",
+  "location": "Guwahati",
+  "email": "aijulhussain14336@gmail.com",
+  "linkedin": "linkedin.com/in/aijul-hussain-472816203",
+  "specialties": [
+    "Natural Language Processing and Neural Machine Translation",
+    "Large Language Models, RAG and Agentic AI (LangChain, LangGraph)",
+    "Deep Learning and Machine Learning in Python"
+  ],
+  "years_experience": 1,
+  "education": [
+    {
+      "degree": "M.Tech in Computer Science and Engineering (Specialization: Artificial Intelligence)",
+      "institution": "National Institute of Technology, Silchar",
+      "year": "2025"
+    },
+    {
+      "degree": "B.Tech in Information Technology",
+      "institution": "Gauhati University Institute of Science and Technology",
+      "year": "2023"
+    }
+  ]
+}

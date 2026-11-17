@@ -1,0 +1,8 @@
+I am an AI/ML engineer and researcher with 1 year of experience in Natural Language Processing and Machine Learning.
+My expertise includes fine-tuning and evaluating neural machine translation models, building LLM applications with RAG and LangGraph, and developing deep learning solutions in Python with PyTorch, TensorFlow and Hugging Face.
+
+Currently, I’m focused on improving translation quality for low-resource Indic languages as a Junior Research Fellow at IIT Guwahati, and on building LLM projects with automated evaluation and tracing.
+
+My background includes an M.Tech in Artificial Intelligence from NIT Silchar, a B.Tech in Information Technology from Gauhati University Institute of Science and Technology, and a data analytics internship where I worked with Python, SQL and Power BI and presented findings to client teams.
+
+I counted the 1 year from your full-time work at IIT Guwahati, so change it if you want your internships included. I used “AI/ML engineer and researcher” as the profession because it fits both your research role and the IBM job titles. If you’d rather say “Data Scientist”, I can swap it in.

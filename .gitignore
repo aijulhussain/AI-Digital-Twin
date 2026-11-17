@@ -9,3 +9,8 @@ wheels/
 # Virtual environments
 .venv
 .env
+
+
+lambda-deployment.zip
+lambda-package/
+memory/
